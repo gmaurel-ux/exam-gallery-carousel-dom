@@ -50,7 +50,8 @@ for (let i = 0; i < carouselBTNS.length; i++) {
 		H3Text.textContent = h3;
 		PPText.textContent = pp;
 		carouselBTNS[i].appendChild(btnDescription);
-		carouselBTNS[i].appendChild(H2Text);x
+		carouselBTNS[i].appendChild(H2Text);
+		x;
 		carouselBTNS[i - 1].classList.remove("carousel-btn-active");
 		carouselBTNS[i].classList.add("carousel-btn-active");
 	});
@@ -59,4 +60,4 @@ for (let i = 0; i < carouselBTNS.length; i++) {
 // setTimeout(() => {
 // 	carouselBTNS[i - 1].classList.remove("carousel-btn-active");
 // 	carouselBTNS[i].classList.add("carousel-btn-active");
-// }, 20);
+// }, 250);
